@@ -16,6 +16,7 @@ This script allows you to download a 3D model from Vectary and convert it to the
 - `gltf-pipeline` for converting the model:
    ```bash 
    npm install -g gltf-pipeline
+   ```
 
 ## Setting up the project
 
@@ -24,7 +25,18 @@ This script allows you to download a 3D model from Vectary and convert it to the
 3. Install the required dependencies by running:
    ```bash
    poetry install --no-root
+   ```
+
+## Usage
+
+```bash
+poetry run python run.py
+```
+
+Paste the Vectary URL when asked: the result is `<model-id>.gltf` in the current folder.
 
 ## Example Vectary model URL
 
+```
 https://www.vectary.com/viewer/v1/?model=73e4e032-a0d1-4440-99c0-155856c6b30d&env=studio3&turntable=3
+```
